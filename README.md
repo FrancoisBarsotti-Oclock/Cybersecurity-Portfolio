@@ -1,3 +1,4 @@
+![Bannière du dépôt](https://github.com/FrancoisBarsotti-Oclock/Cybersecurity-Portfolio/blob/main/images/Banni%C3%A8re%20Cybersecurity-Portfolio_GitHub.png)
 # 🛡️ Cybersecurity Portfolio
 
 > Bienvenue sur mon portfolio technique. Vous trouverez ici une sélection de projets réalisés dans le cadre de ma reconversion vers les métiers de l'administration d'infrastructures sécurisées et de la cybersécurité.
