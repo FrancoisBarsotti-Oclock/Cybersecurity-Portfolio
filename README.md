@@ -41,7 +41,7 @@ Ce dépôt centralise les différents projets réalisés afin de démontrer mes 
 | --------------------------- | ------------------------ | ---------------------------------------- |
 | 🔐 **[WireGuard-HomeVPN](https://github.com/FrancoisBarsotti-Oclock/WireGuard-HomeVPN)**    | VPN auto-hébergé         | Linux Mint, WireGuard, iptables, Livebox |
 | 🖥️ **[TargetTech-WinKiosk](https://github.com/FrancoisBarsotti-Oclock/TargetTech-Kiosk)** | Kiosque Windows sécurisé | Windows 11, PowerShell, VMware           |
-| 🗂️ **GLPI-ITIL**           | Gestion des incidents    | GLPI, Apache, MariaDB                    |
+| 🗂️ **[GLPI-ITIL](https://github.com/FrancoisBarsotti-Oclock/-GLPI-ITIL-Lab/tree/main)**           | Gestion des incidents    | GLPI, Apache, MariaDB                    |
 | 📊 **Zabbix-Monitoring**    | Supervision              | Zabbix, Debian                           |
 | 🌐 **Nmap-Network-Audit**   | Audit réseau             | Kali Linux, Nmap                         |
 | 🛡️ **Wazuh-SIEM**          | SIEM                     | Wazuh, Elastic Stack                     |
