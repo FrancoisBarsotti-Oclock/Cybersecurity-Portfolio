@@ -14,7 +14,7 @@
 
 Je suis actuellement en reconversion professionnelle vers les métiers de l'administration d'infrastructures sécurisées et de la cybersécurité.
 
-Après avoir obtenu le titre professionnel **Administrateur d'Infrastructures Sécurisées (AIS)**, je poursuis mon parcours avec un Master spécialisé en cybersécurité et hacking éthique.
+En attente du titre professionnel **Administrateur d'Infrastructures Sécurisées (AIS)**, je poursuis mon parcours avec un Master spécialisé en cybersécurité et hacking éthique.
 
 À travers ce portfolio, je partage des projets concrets qui illustrent les compétences acquises en administration systèmes, réseaux, virtualisation, automatisation et sécurité des infrastructures.
 
