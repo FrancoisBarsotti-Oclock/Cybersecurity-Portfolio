@@ -126,8 +126,8 @@ L'objectif est de proposer une documentation claire, reproductible et orientée 
 
 Je suis toujours ouvert aux échanges autour de l'administration systèmes, des réseaux et de la cybersécurité.
 
-* 💼 LinkedIn : *(ajouter votre profil)*
-* 💻 GitHub : *(ajouter votre profil GitHub)*
+* 💼 LinkedIn : *(www.linkedin.com/in/françois-barsotti-07780041)*
+* 💻 GitHub : *(https://github.com/FrancoisBarsotti-Oclock)*
 
 ---
 
